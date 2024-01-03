@@ -6,7 +6,7 @@ Build-Depends:
  debhelper-compat (= 13)
 Build-Depends-Indep: doxygen (>= 1.8.8)
 Rules-Requires-Root: no
-Standards-Version: 4.6.0
+Standards-Version: 4.6.2
 Section: libs
 Vcs-Git: https://salsa.debian.org/debian/libdatrie.git
 Vcs-Browser: https://salsa.debian.org/debian/libdatrie
@@ -17,7 +17,7 @@ Section: libdevel
 Architecture: any
 Multi-Arch: same
 Pre-Depends: ${misc:Pre-Depends}
-Depends: libdatrie1 (= ${binary:Version}), pkg-config, ${misc:Depends}
+Depends: libdatrie1 (= ${binary:Version}), pkgconf, ${misc:Depends}
 Suggests: libdatrie-doc (= ${source:Version})
 Description: Development files for double-array trie library
  Trie is a kind of digital search tree, an efficient indexing method in which
