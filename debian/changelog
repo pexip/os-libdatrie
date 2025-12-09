@@ -1,3 +1,13 @@
+libdatrie (0.2.13-3) unstable; urgency=medium
+
+  * Switch from pkg-config to pkgconf
+    - libdatrie-dev: Dep on pkgconf
+    - d/tests/control: Dep on pkgconf for build test
+  * d/copyright: Update packaging years
+  * Declare compliance with Debian Policy 4.6.2 (no changes)
+
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Wed, 03 Jan 2024 12:08:47 +0700
+
 libdatrie (0.2.13-2+pexip24u3) pexip-bookworm; urgency=medium
 
   * New versioning scheme
