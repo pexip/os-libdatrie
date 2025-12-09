@@ -1,3 +1,9 @@
+libdatrie (0.2.13-3+pexip25u1) pexip-trixie; urgency=medium
+
+  * Initial trixie build
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Tue, 09 Dec 2025 13:46:13 +0000
+
 libdatrie (0.2.13-3) unstable; urgency=medium
 
   * Switch from pkg-config to pkgconf
